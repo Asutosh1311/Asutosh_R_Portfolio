@@ -13,14 +13,17 @@ import {
   Map, 
   Mail, 
   Github, 
-  Linkedin,
+  Linkedin, 
   FileText, 
   Dribbble, 
   Globe, 
   ChevronRight, 
   ExternalLink, 
   Cpu, 
-  LineChart 
+  LineChart,
+  Code2,
+  Trophy,
+  Brain
 } from 'lucide-react';
 import { PROJECTS, EXPERIENCES, CERTIFICATIONS, SKILLS } from '../data';
 
@@ -86,15 +89,26 @@ export default function ProfessionalView({ onUnlockSecret }: ProfessionalViewPro
           <motion.div 
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
-            className="flex items-center space-x-2 cursor-pointer select-none"
+            className="flex items-center space-x-2.5 cursor-pointer select-none group"
             onClick={handleNameClick}
           >
-            <div className="w-8 h-8 rounded-lg bg-teal-500 flex items-center justify-center font-bold text-slate-950">
-              AR
+            <div className="relative">
+              <div className="absolute inset-0 bg-teal-400/20 rounded-lg blur-xs animate-pulse" />
+              <div className="relative w-9 h-9 rounded-lg bg-slate-900 border border-teal-500/40 flex items-center justify-center font-bold text-teal-400 transition-all duration-300 group-hover:border-teal-400 group-hover:bg-teal-505 group-hover:text-teal-300">
+                <svg viewBox="0 0 100 100" className="w-5 h-5 stroke-current fill-none stroke-[8px]">
+                  <polygon points="50,15 85,35 85,75 50,95 15,75 15,35" />
+                  <polyline points="35,45 50,35 65,45 50,75 50,35" />
+                </svg>
+              </div>
             </div>
-            <span className="font-mono text-xs tracking-widest text-slate-400 font-semibold hover:text-teal-400 transition-colors">
-              ASUTOSH RATH
-            </span>
+            <div className="flex flex-col">
+              <span className="font-mono text-xs tracking-widest text-slate-100 font-bold group-hover:text-teal-400 transition-colors">
+                ASUTOSH RATH
+              </span>
+              <span className="text-[9px] font-mono tracking-widest text-teal-500/60 uppercase">
+                Data Intel Core
+              </span>
+            </div>
           </motion.div>
 
           <div className="hidden md:flex space-x-8 text-xs font-mono tracking-wider text-slate-400">
@@ -149,6 +163,34 @@ export default function ProfessionalView({ onUnlockSecret }: ProfessionalViewPro
               I enjoy understanding architecture, uncovering hidden relationships in data matrices, and designing elegant models. 
               My focus spans data intelligence, machine learning pipelines, robotics, and learning how everyday systems function.
             </p>
+
+            {/* Subtle Hero Profiles indicator */}
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs font-mono text-slate-500">
+              <a href="https://github.com/asutosh2000" target="_blank" rel="noreferrer" className="hover:text-teal-400 transition-colors flex items-center space-x-1">
+                <span>GitHub</span>
+                <span className="text-[9px] opacity-60">↗</span>
+              </a>
+              <span className="text-slate-800">•</span>
+              <a href="https://linkedin.com/in/asutosh-rath" target="_blank" rel="noreferrer" className="hover:text-teal-400 transition-colors flex items-center space-x-1">
+                <span>LinkedIn</span>
+                <span className="text-[9px] opacity-60">↗</span>
+              </a>
+              <span className="text-slate-800">•</span>
+              <a href="https://leetcode.com/u/asutosh2000" target="_blank" rel="noreferrer" className="hover:text-teal-400 transition-colors flex items-center space-x-1">
+                <span>LeetCode</span>
+                <span className="text-[9px] opacity-60">↗</span>
+              </a>
+              <span className="text-slate-800">•</span>
+              <a href="https://www.hackerrank.com/profile/asutosh2000" target="_blank" rel="noreferrer" className="hover:text-teal-400 transition-colors flex items-center space-x-1">
+                <span>HackerRank</span>
+                <span className="text-[9px] opacity-60">↗</span>
+              </a>
+              <span className="text-slate-800">•</span>
+              <a href="https://www.kaggle.com/asutosh2000" target="_blank" rel="noreferrer" className="hover:text-teal-400 transition-colors flex items-center space-x-1">
+                <span>Kaggle</span>
+                <span className="text-[9px] opacity-60">↗</span>
+              </a>
+            </div>
 
             <div className="flex flex-wrap gap-4 pt-4">
               <a 
@@ -472,25 +514,32 @@ export default function ProfessionalView({ onUnlockSecret }: ProfessionalViewPro
               </div>
             </div>
 
-            <div className="flex space-x-3 pt-2">
-              <a href="https://github.com/Asutosh-R" target="_blank" rel="noreferrer" className="p-3 bg-slate-900/50 border border-slate-900 text-slate-400 hover:text-teal-400 hover:border-teal-500/30 rounded-lg transition-colors">
-                <Github className="w-4 h-4" />
-              </a>
-              <a href="https://linkedin.com/in/asutosh1311" target="_blank" rel="noreferrer" className="p-3 bg-slate-900/50 border border-slate-900 text-slate-400 hover:text-teal-400 hover:border-teal-500/30 rounded-lg transition-colors">
-                <Linkedin className="w-4 h-4" />
-              </a>
-              <a href="https://leetcode.com/u/asu0213/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode profile">
-                <img src="/icons/leetcode.svg" alt="LeetCode" />
-              </a>
-              <a href="https://www.hackerrank.com/profile/asutoshrath2000" target="_blank" rel="noopener noreferrer" aria-label="HackerRank profile">
-                <img src="/icons/hackerrank.svg" alt="HackerRank" />
-              </a>
-              <a href="https://www.kaggle.com/asutoshrath" target="_blank" rel="noopener noreferrer" aria-label="Kaggle profile">
-                <img src="/icons/kaggle.svg" alt="Kaggle" />
-              </a>
+            <div className="space-y-4 pt-2">
+              <label className="font-mono text-[10px] text-teal-400 uppercase tracking-widest block font-semibold">// CONNECT & EXPLORE PROFILES</label>
+              <div className="flex flex-wrap gap-2.5">
+                <a href="https://github.com/Asutosh1311" target="_blank" rel="noreferrer" className="px-3 py-2 bg-slate-900/50 border border-slate-900 text-slate-400 hover:text-teal-400 hover:border-teal-500/30 rounded-lg transition-all flex items-center space-x-1.5" title="GitHub">
+                  <Github className="w-3.5 h-3.5 shrink-0" />
+                  <span className="text-[10px] font-mono">GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/asutosh1311" target="_blank" rel="noreferrer" className="px-3 py-2 bg-slate-900/50 border border-slate-900 text-slate-400 hover:text-teal-400 hover:border-teal-500/30 rounded-lg transition-all flex items-center space-x-1.5" title="LinkedIn">
+                  <Linkedin className="w-3.5 h-3.5 shrink-0" />
+                  <span className="text-[10px] font-mono">LinkedIn</span>
+                </a>
+                <a href="https://leetcode.com/u/Asutosh1311" target="_blank" rel="noreferrer" className="px-3 py-2 bg-slate-900/50 border border-slate-900 text-slate-400 hover:text-teal-400 hover:border-teal-500/30 rounded-lg transition-all flex items-center space-x-1.5" title="LeetCode">
+                  <Code2 className="w-3.5 h-3.5 shrink-0" />
+                  <span className="text-[10px] font-mono">LeetCode</span>
+                </a>
+                <a href="https://www.hackerrank.com/profile/Asutosh1311" target="_blank" rel="noreferrer" className="px-3 py-2 bg-slate-900/50 border border-slate-900 text-slate-400 hover:text-teal-400 hover:border-teal-500/30 rounded-lg transition-all flex items-center space-x-1.5" title="HackerRank">
+                  <Trophy className="w-3.5 h-3.5 shrink-0" />
+                  <span className="text-[10px] font-mono font-semibold">HackerRank</span>
+                </a>
+                <a href="https://www.kaggle.com/asutoshrath" target="_blank" rel="noreferrer" className="px-3 py-2 bg-slate-900/50 border border-slate-900 text-slate-400 hover:text-teal-400 hover:border-teal-500/30 rounded-lg transition-all flex items-center space-x-1.5" title="Kaggle">
+                  <Brain className="w-3.5 h-3.5 shrink-0" />
+                  <span className="text-[10px] font-mono">Kaggle</span>
+                </a>
+              </div>
             </div>
           </div>
-          
 
           <div className="md:col-span-8 bg-slate-900/40 border border-slate-900 p-6 sm:p-8 rounded-xl relative">
             {formSubmitted ? (

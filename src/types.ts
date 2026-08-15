@@ -48,7 +48,6 @@ export interface Car {
 export interface GameSaveState {
   coins: number;
   highScore: number;
-  cyberHighScore?: number;
   currentCarId: string;
   levelsCompleted: number; // 1.0 to 3.5
   upgrades: {

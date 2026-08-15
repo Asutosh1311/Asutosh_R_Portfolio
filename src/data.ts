@@ -20,7 +20,7 @@ export const SKILLS = [
 export const PROJECTS: Project[] = [
   {
     id: 'house-prices',
-    title: 'House Price Regression Model',
+    title: 'House Price Prediction Model',
     description: 'Advanced predictive modeling to project housing market valuations using ensemble algorithms.',
     longDescription: 'Developed a comprehensive feature-engineered regression model utilizing XGBoost, Random Forests, and Ridge Regression. Focused heavily on addressing skewness, handle multi-collinearity, and leverage categorical target encodings.',
     technologies: ['Python', 'Scikit-Learn', 'Pandas', 'XGBoost', 'Seaborn'],
@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
       'Engineered location-based density variables and square footage aggregates that boosted model R² score to 0.915.',
       'Implemented robust pipeline automation using target-transformer objects to gracefully handle highly skewed features.'
     ],
-    githubUrl: 'https://github.com/example/house-prices-regression',
+    githubUrl: 'https://github.com/Asutosh1311/Advanced-House-Price-Prediction',
     demoUrl: '#',
     category: 'Machine Learning'
   },
@@ -42,13 +42,13 @@ export const PROJECTS: Project[] = [
       'Isolated contract type and customer support tickets as the primary predictors of subscription drops.',
       'Designed self-updating executive analytics dashboards displaying monthly retention trends and churn mitigation alerts.'
     ],
-    githubUrl: 'https://github.com/example/customer-churn',
+    githubUrl: 'https://github.com/Asutosh1311/Customer-Churn-Analysis',
     demoUrl: '#',
     category: 'Data Analysis'
   },
   {
     id: 'retail-sales-eda',
-    title: 'Retail Sales Exploratory Data Analysis',
+    title: 'Retail Sales Store Traffic insights Data Analysis',
     description: 'Comprehensive analysis of omnichannel retail transaction streams to forecast seasonal demand peaks.',
     longDescription: 'Identified seasonal traffic variations, branch-level profit indexes, and promotional velocity multipliers. Applied time-series decomposition to provide automated stock-level optimization guides.',
     technologies: ['Python', 'SQL', 'Seaborn', 'Pandas', 'Statsmodels'],
@@ -56,7 +56,7 @@ export const PROJECTS: Project[] = [
       'Discovered structured product bundling combinations that consistently increased margins during holiday quarters.',
       'Applied seasonal decomposition techniques to capture sales rhythms and outline inventory forecast recommendations.'
     ],
-    githubUrl: 'https://github.com/example/retail-sales-eda',
+    githubUrl: 'https://github.com/Asutosh1311/Retail-Sales-Store-Traffic-Insights',
     demoUrl: '#',
     category: 'Data Analysis'
   },
@@ -70,7 +70,7 @@ export const PROJECTS: Project[] = [
       'Reduced sparse-matrix dimensions using Singular Value Decomposition (SVD), achieving high responsiveness.',
       'Built a hybrid recommendation layer blending content tags with item-item similarities for high precision.'
     ],
-    githubUrl: 'https://github.com/example/book-recommender',
+    githubUrl: 'https://github.com/Asutosh1311/Bookrec-System',
     demoUrl: '#',
     category: 'Machine Learning'
   },
@@ -84,7 +84,7 @@ export const PROJECTS: Project[] = [
       'Integrated vehicle depreciation curves based on compounding mileage indicators and make coefficients.',
       'Constructed modular residual analyses checking absolute error across various vehicle mileage brackets.'
     ],
-    githubUrl: 'https://github.com/example/car-price-prediction',
+    githubUrl: 'https://github.com/Asutosh1311/Regression-of-used-Car-Pricese-prediction',
     demoUrl: '#',
     category: 'Machine Learning'
   },
@@ -101,14 +101,28 @@ export const PROJECTS: Project[] = [
     githubUrl: 'https://github.com/example/kaggle-notebooks',
     demoUrl: '#',
     category: 'Machine Learning'
+  },
+  {
+    id: 'Sales data analysis',
+    title: 'Sales Data Analysis',
+    description: ' A comprehensive analysis of sales data to identify trends, patterns, and insights for business growth.',
+    longDescription: 'A repository featuring optimized setups for tabular data prediction, out-of-fold cross-validations, log-loss tuners, and hyperparameter validation frameworks.',
+    technologies: ['Power BI'],
+    keyLearnings: [
+      'Mastered feature-selection mechanisms to minimize training noise and control tree model over-fitting.',
+      'Designed validation loops that maintain clean alignments between internal scores and public tests.'
+    ],
+    githubUrl: 'https://github.com/example/kaggle-notebooks',
+    demoUrl: '#',
+    category: 'Data Analysis'
   }
 ];
 
 export const EXPERIENCES: Experience[] = [
   {
     id: 'interior-design',
-    company: 'Interior Design Industry',
-    role: 'Operational Analyst & Systems Support',
+    company: 'Cornerstone Designs Studio',
+    role: 'Project & Operation Coordinator',
     period: 'May 2025 – Present',
     description: 'Applying process-driven analytical systems inside interior execution architecture. Analyzing design operational workflows, cost pipelines, and material tracking data for streamlined output.',
     highlights: [
@@ -134,12 +148,12 @@ export const CERTIFICATIONS: Certification[] = [
     id: 'google-ml',
     title: 'Google Machine Learning Specialization',
     issuer: 'Coursera (Google Cloud)',
-    year: '2025'
+    year: '2023'
   },
   {
     id: 'andrew-ng-ml',
     title: 'Machine Learning Specialization by Andrew Ng',
     issuer: 'Stanford University & DeepLearning.AI (Coursera)',
-    year: '2024'
+    year: '2022'
   }
 ];
